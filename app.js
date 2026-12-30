@@ -17,7 +17,7 @@ if (
   msg.textContent = 'آدرس یا کلید Supabase درست وارد نشده است.';
 } else {
 
-  const sb = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+ const sb = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
   let user = null;
   let started = null;
