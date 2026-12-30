@@ -3,8 +3,7 @@ import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js
 // این دو مقدار را در کامپیوتر خودت با Project URL و Publishable key جایگزین کن.
 // هرگز Secret key یا service_role را اینجا نگذار.
 const SUPABASE_URL = 'sb_publishable_3HCqRLpzOwgpZ0-WqY81Pw_0jj766e9';
-const SUPABASE_PUBLISHABLE_KEY = 'sb_secret_3wlvLHdYNdUAGkPrPRRJ5A_c1Vp43Bu';
-
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_3HCqRLpzOwgpZ0-WqY81Pw_0jj766e9';
 const authBox=document.getElementById('auth'), appBox=document.getElementById('app'), msg=document.getElementById('authMessage');
 if(SUPABASE_URL.includes('PASTE_')||SUPABASE_PUBLISHABLE_KEY.includes('PASTE_')){
  msg.textContent='ابتدا Project URL و Publishable key را در app.js وارد کن.';
