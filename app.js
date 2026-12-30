@@ -1,9 +1,10 @@
+const SUPABASE_URL = 'sb_publishable_3HCqRLpzOwgpZ0-WqY81Pw_0jj766e9';
 
-import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_3HCqRLpzOwgpZ0-WqY81Pw_0jj766e9';
 
 // اطلاعات پروژه خودت را اینجا وارد کن
-const SUPABASE_URL = 'PROJECT_URL';
-const SUPABASE_PUBLISHABLE_KEY = 'PUBLISHABLE_KEY';
+const SUPABASE_URL = 'sb_publishable_3HCqRLpzOwgpZ0-WqY81Pw_0jj766e9';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_3HCqRLpzOwgpZ0-WqY81Pw_0jj766e9';
 
 const sb = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 
