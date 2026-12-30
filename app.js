@@ -2,7 +2,7 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
 // اطلاعات اتصال Supabase
-const SUPABASE_URL = 'https://aosxyhhjxsbgjywoeudy.supabase.co';
+const SUPABASE_URL = 'https://aosxyhhjxsbgjywoeudy.supabase.co/rest/v1/';
 const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_3HCqRLpzOwgpZ0-WqY81Pw_0jj766e9';
 
 const authBox = document.getElementById('auth');
